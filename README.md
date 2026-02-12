@@ -1,10 +1,3 @@
-Parfait 👍
-Voici un **README clair, professionnel et prêt à être utilisé**, adapté à ton **projet Laravel To-Do List avec authentification**, hébergement et bonnes pratiques Git.
-
-Tu peux le copier tel quel dans un fichier `README.md`.
-
----
-
 # 📝 TODOLIST_Hebergement
 
 ## 📌 Description du projet
